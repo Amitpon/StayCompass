@@ -102,7 +102,17 @@ try:
                     df = df[~df["neighbourhood"].isin(exclude_neighbourhoods)]
             if df.empty:
                 continue
-            if group_by_city:
+            if group_by_city and split_by_room_type:
+                # City × room type: one row per room type within the city
+                grouped = df.groupby("room_type").agg(
+                    predicted_price=("predicted_price", "median"),
+                    listed_price=("listed_price", "median"),
+                    listings=("listings", "sum"),
+                    distance_km=("distance_km", "median"),
+                ).reset_index()
+                grouped["neighbourhood"] = "-"
+                grouped["city"] = c
+            elif group_by_city:
                 grouped = pd.DataFrame([{
                     "neighbourhood": "-",
                     "room_type": single_room_type if single_room_type else "Mixed",
