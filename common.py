@@ -17,6 +17,21 @@ CITIES = [
 
 ROOM_TYPES = ["Entire home/apt", "Private room", "Shared room", "Hotel room"]
 
+# Average annual EUR exchange rate for 2025 (local currency units per 1 EUR).
+# Source: ECB / X-Rates annual averages (same rates used to train the price models
+# in EDA.ipynb). Cities not listed already report their price in EUR (rate = 1.0).
+# IMPORTANT: the XGBoost models were trained on price_eur = price / rate, so
+# load_listings() applies this same conversion to keep listed vs predicted prices
+# on the same (EUR) scale.
+CURRENCY_RATES = {
+    "London": 0.8571,      # GBP
+    "Oslo": 11.723,        # NOK
+    "Stockholm": 11.065,   # SEK
+    "Copenhagen": 7.4645,  # DKK
+    "Budapest": 397.81,    # HUF
+    "Prague": 24.691,      # CZK
+}
+
 LANDMARKS = {
     "London": {"landmark": {"name": "Trafalgar Square", "lat": 51.5080, "lon": -0.1281},
                "hub": {"name": "Canary Wharf", "lat": 51.5054, "lon": -0.0235}},
@@ -296,6 +311,10 @@ def load_listings(city: str) -> pd.DataFrame:
     df["price"] = pd.to_numeric(df["price"], errors="coerce")
     df = df.dropna(subset=["price", "latitude", "longitude"])
     df = df[df["price"] > 0]
+    # Convert local-currency price to EUR so it matches the model's EUR predictions.
+    # Non-Eurozone cities (London/Oslo/Stockholm/Copenhagen/Budapest/Prague) quote
+    # price in local currency; every other city already reports EUR (rate = 1.0).
+    df["price"] = df["price"] / CURRENCY_RATES.get(city, 1.0)
     return df
 
 
