@@ -1,0 +1,1363 @@
+{
+  "London": {
+    "feature_cols": [
+      "distance_km_landmark",
+      "distance_km_hub",
+      "availability_365",
+      "neighbourhood",
+      "room_type",
+      "host_multi_listing"
+    ],
+    "categorical_cols": [
+      "neighbourhood",
+      "room_type",
+      "host_multi_listing"
+    ],
+    "category_levels": {
+      "neighbourhood": [
+        "Barking and Dagenham",
+        "Barnet",
+        "Bexley",
+        "Brent",
+        "Bromley",
+        "Camden",
+        "City of London",
+        "Croydon",
+        "Ealing",
+        "Enfield",
+        "Greenwich",
+        "Hackney",
+        "Hammersmith and Fulham",
+        "Haringey",
+        "Harrow",
+        "Havering",
+        "Hillingdon",
+        "Hounslow",
+        "Islington",
+        "Kensington and Chelsea",
+        "Kingston upon Thames",
+        "Lambeth",
+        "Lewisham",
+        "Merton",
+        "Newham",
+        "Redbridge",
+        "Richmond upon Thames",
+        "Southwark",
+        "Sutton",
+        "Tower Hamlets",
+        "Waltham Forest",
+        "Wandsworth",
+        "Westminster"
+      ],
+      "room_type": [
+        "Entire home/apt",
+        "Hotel room",
+        "Private room",
+        "Shared room"
+      ],
+      "host_multi_listing": [
+        "no",
+        "yes"
+      ]
+    },
+    "best_params": {
+      "learning_rate": 0.1,
+      "max_depth": 4,
+      "subsample": 0.8,
+      "colsample_bytree": 0.8,
+      "n_estimators": 421
+    },
+    "val_weighted_rmse_log": 0.7744120369300522,
+    "city_std": 273.3868802294714,
+    "price_bounds": {
+      "min": 9.3338000233345,
+      "max": 5954.964414887411
+    }
+  },
+  "Rome": {
+    "feature_cols": [
+      "distance_km_landmark",
+      "distance_km_hub",
+      "availability_365",
+      "neighbourhood",
+      "room_type",
+      "host_multi_listing"
+    ],
+    "categorical_cols": [
+      "neighbourhood",
+      "room_type",
+      "host_multi_listing"
+    ],
+    "category_levels": {
+      "neighbourhood": [
+        "I Centro Storico",
+        "II Parioli/Nomentano",
+        "III Monte Sacro",
+        "IV Tiburtina",
+        "IX Eur",
+        "V Prenestino/Centocelle",
+        "VI Roma delle Torri",
+        "VII San Giovanni/Cinecittà",
+        "VIII Appia Antica",
+        "X Ostia/Acilia",
+        "XI Arvalia/Portuense",
+        "XII Monte Verde",
+        "XIII Aurelia",
+        "XIV Monte Mario",
+        "XV Cassia/Flaminia"
+      ],
+      "room_type": [
+        "Entire home/apt",
+        "Hotel room",
+        "Private room",
+        "Shared room"
+      ],
+      "host_multi_listing": [
+        "no",
+        "yes"
+      ]
+    },
+    "best_params": {
+      "learning_rate": 0.05,
+      "max_depth": 5,
+      "subsample": 0.8,
+      "colsample_bytree": 0.8,
+      "n_estimators": 348
+    },
+    "val_weighted_rmse_log": 0.8112274181074799,
+    "city_std": 145.48234238102776,
+    "price_bounds": {
+      "min": 16.0,
+      "max": 1746.0
+    }
+  },
+  "Madrid": {
+    "feature_cols": [
+      "distance_km_landmark",
+      "distance_km_hub",
+      "neighbourhood",
+      "room_type"
+    ],
+    "categorical_cols": [
+      "neighbourhood",
+      "room_type"
+    ],
+    "category_levels": {
+      "neighbourhood": [
+        "Abrantes",
+        "Acacias",
+        "Adelfas",
+        "Aeropuerto",
+        "Aguilas",
+        "Alameda de Osuna",
+        "Almagro",
+        "Almenara",
+        "Almendrales",
+        "Aluche",
+        "Ambroz",
+        "Amposta",
+        "Apostol Santiago",
+        "Arapiles",
+        "Aravaca",
+        "Arcos",
+        "Argüelles",
+        "Atocha",
+        "Bellas Vistas",
+        "Berruguete",
+        "Buenavista",
+        "Butarque",
+        "Campamento",
+        "Canillas",
+        "Canillejas",
+        "Casa de Campo",
+        "Casco Histórico de Barajas",
+        "Casco Histórico de Vallecas",
+        "Casco Histórico de Vicálvaro",
+        "Castellana",
+        "Castilla",
+        "Castillejos",
+        "Chopera",
+        "Ciudad Jardín",
+        "Ciudad Universitaria",
+        "Colina",
+        "Comillas",
+        "Concepción",
+        "Corralejos",
+        "Cortes",
+        "Costillares",
+        "Cuatro Caminos",
+        "Cuatro Vientos",
+        "Cármenes",
+        "Delicias",
+        "El Goloso",
+        "El Pardo",
+        "El Plantío",
+        "El Viso",
+        "Embajadores",
+        "Entrevías",
+        "Estrella",
+        "Fontarrón",
+        "Fuente del Berro",
+        "Fuentelareina",
+        "Gaztambide",
+        "Goya",
+        "Guindalera",
+        "Hellín",
+        "Hispanoamérica",
+        "Horcajo",
+        "Ibiza",
+        "Imperial",
+        "Jerónimos",
+        "Justicia",
+        "La Paz",
+        "Legazpi",
+        "Lista",
+        "Los Angeles",
+        "Los Rosales",
+        "Lucero",
+        "Marroquina",
+        "Media Legua",
+        "Mirasierra",
+        "Moscardó",
+        "Niño Jesús",
+        "Nueva España",
+        "Numancia",
+        "Opañel",
+        "Orcasitas",
+        "Orcasur",
+        "Pacífico",
+        "Palacio",
+        "Palomas",
+        "Palomeras Bajas",
+        "Palomeras Sureste",
+        "Palos de Moguer",
+        "Pavones",
+        "Peñagrande",
+        "Pilar",
+        "Pinar del Rey",
+        "Piovera",
+        "Portazgo",
+        "Pradolongo",
+        "Prosperidad",
+        "Pueblo Nuevo",
+        "Puerta Bonita",
+        "Puerta del Angel",
+        "Quintana",
+        "Recoletos",
+        "Rejas",
+        "Rios Rosas",
+        "Rosas",
+        "Salvador",
+        "San Andrés",
+        "San Cristobal",
+        "San Diego",
+        "San Fermín",
+        "San Isidro",
+        "San Juan Bautista",
+        "San Pascual",
+        "Santa Eugenia",
+        "Simancas",
+        "Sol",
+        "Timón",
+        "Trafalgar",
+        "Universidad",
+        "Valdeacederas",
+        "Valdefuentes",
+        "Valdemarín",
+        "Valdezarza",
+        "Vallehermoso",
+        "Valverde",
+        "Ventas",
+        "Vinateros",
+        "Vista Alegre",
+        "Zofío"
+      ],
+      "room_type": [
+        "Entire home/apt",
+        "Hotel room",
+        "Private room",
+        "Shared room"
+      ]
+    },
+    "best_params": {
+      "learning_rate": 0.1,
+      "max_depth": 8,
+      "subsample": 0.8,
+      "colsample_bytree": 0.8,
+      "n_estimators": 32
+    },
+    "val_weighted_rmse_log": 0.6433923987961893,
+    "city_std": 149.34796553055634,
+    "price_bounds": {
+      "min": 7.0,
+      "max": 2283.0
+    }
+  },
+  "Berlin": {
+    "feature_cols": [
+      "distance_km_landmark",
+      "distance_km_hub",
+      "availability_365",
+      "neighbourhood",
+      "room_type",
+      "host_multi_listing"
+    ],
+    "categorical_cols": [
+      "neighbourhood",
+      "room_type",
+      "host_multi_listing"
+    ],
+    "category_levels": {
+      "neighbourhood": [
+        "Adlershof",
+        "Albrechtstr.",
+        "Alexanderplatz",
+        "Allende-Viertel",
+        "Alt  Treptow",
+        "Alt-Hohenschönhausen Nord",
+        "Alt-Hohenschönhausen Süd",
+        "Alt-Lichtenberg",
+        "Altglienicke",
+        "Altstadt-Kietz",
+        "Barstraße",
+        "Baumschulenweg",
+        "Biesdorf",
+        "Blankenburg/Heinersdorf/Märchenland",
+        "Blankenfelde/Niederschönhausen",
+        "Bohnsdorf",
+        "Britz",
+        "Brunnenstr. Nord",
+        "Brunnenstr. Süd",
+        "Brunsbütteler Damm",
+        "Buch",
+        "Buchholz",
+        "Buckow",
+        "Buckow Nord",
+        "Charlottenburg Nord",
+        "Dammvorstadt",
+        "Drakestr.",
+        "Düsseldorfer Straße",
+        "Falkenhagener Feld",
+        "Fennpfuhl",
+        "Forst Grunewald",
+        "Frankfurter Allee Nord",
+        "Frankfurter Allee Süd",
+        "Frankfurter Allee Süd FK",
+        "Friedenau",
+        "Friedrichsfelde Nord",
+        "Friedrichsfelde Süd",
+        "Friedrichshagen",
+        "Gatow / Kladow",
+        "Gropiusstadt",
+        "Grunewald",
+        "Grünau",
+        "Hakenfelde",
+        "Halensee",
+        "Haselhorst",
+        "Heerstrasse",
+        "Heerstraße Nord",
+        "Hellersdorf-Nord",
+        "Hellersdorf-Süd",
+        "Helmholtzplatz",
+        "Johannisthal",
+        "Kantstraße",
+        "Karl-Marx-Allee-Nord",
+        "Karl-Marx-Allee-Süd",
+        "Karlshorst",
+        "Karow",
+        "Kaulsdorf",
+        "Kurfürstendamm",
+        "Kölln. Vorstadt/Spindlersf.",
+        "Köllnische Heide",
+        "Köpenick-Nord",
+        "Köpenick-Süd",
+        "Lankwitz",
+        "Lichtenrade",
+        "MV 1",
+        "MV 2",
+        "Mahlsdorf",
+        "Mariendorf",
+        "Marienfelde",
+        "Marzahn-Mitte",
+        "Marzahn-Nord",
+        "Marzahn-Süd",
+        "Mierendorffplatz",
+        "Moabit Ost",
+        "Moabit West",
+        "Müggelheim",
+        "Neu Lichtenberg",
+        "Neu-Hohenschönhausen Süd",
+        "Neue Kantstraße",
+        "Neuköllner Mitte/Zentrum",
+        "Niederschöneweide",
+        "Nord 1",
+        "Nord 2",
+        "Oberschöneweide",
+        "Osloer Straße",
+        "Ost 1",
+        "Ost 2",
+        "Ostpreußendamm",
+        "Otto-Suhr-Allee",
+        "Pankow Süd",
+        "Pankow Zentrum",
+        "Parkviertel",
+        "Plänterwald",
+        "Prenzlauer Berg Nord",
+        "Prenzlauer Berg Nordwest",
+        "Prenzlauer Berg Ost",
+        "Prenzlauer Berg Süd",
+        "Prenzlauer Berg Südwest",
+        "Rahnsdorf/Hessenwinkel",
+        "Regierungsviertel",
+        "Reuterstraße",
+        "Rixdorf",
+        "Rudow",
+        "Rummelsburger Bucht",
+        "Schillerpromenade",
+        "Schloß Charlottenburg",
+        "Schloßstr.",
+        "Schmargendorf",
+        "Schmöckwitz/Karolinenhof/Rauchfangswerder",
+        "Schöneberg-Nord",
+        "Schöneberg-Süd",
+        "Schönholz/Wilhelmsruh/Rosenthal",
+        "Siemensstadt",
+        "Spandau Mitte",
+        "Südliche Friedrichstadt",
+        "Teltower Damm",
+        "Tempelhof",
+        "Tempelhofer Vorstadt",
+        "Tiergarten Süd",
+        "Volkspark Wilmersdorf",
+        "Wedding Zentrum",
+        "Weißensee",
+        "Weißensee Ost",
+        "West 1",
+        "West 2",
+        "West 3",
+        "West 4",
+        "West 5",
+        "Westend",
+        "Wiesbadener Straße",
+        "Wilhelmstadt",
+        "Zehlendorf  Nord",
+        "Zehlendorf  Südwest",
+        "nördliche Luisenstadt",
+        "südliche Luisenstadt"
+      ],
+      "room_type": [
+        "Entire home/apt",
+        "Hotel room",
+        "Private room",
+        "Shared room"
+      ],
+      "host_multi_listing": [
+        "no",
+        "yes"
+      ]
+    },
+    "best_params": {
+      "learning_rate": 0.05,
+      "max_depth": 8,
+      "subsample": 1.0,
+      "colsample_bytree": 1.0,
+      "n_estimators": 169
+    },
+    "val_weighted_rmse_log": 1.1080791893705295,
+    "city_std": 111.76383904643498,
+    "price_bounds": {
+      "min": 10.0,
+      "max": 1858.0
+    }
+  },
+  "Amsterdam": {
+    "feature_cols": [
+      "distance_km_landmark",
+      "distance_km_hub",
+      "availability_365",
+      "neighbourhood",
+      "room_type",
+      "host_multi_listing"
+    ],
+    "categorical_cols": [
+      "neighbourhood",
+      "room_type",
+      "host_multi_listing"
+    ],
+    "category_levels": {
+      "neighbourhood": [
+        "Bijlmer-Centrum",
+        "Bijlmer-Oost",
+        "Bos en Lommer",
+        "Buitenveldert - Zuidas",
+        "Centrum-Oost",
+        "Centrum-West",
+        "De Aker - Nieuw Sloten",
+        "De Baarsjes - Oud-West",
+        "De Pijp - Rivierenbuurt",
+        "Gaasperdam - Driemond",
+        "Geuzenveld - Slotermeer",
+        "IJburg - Zeeburgereiland",
+        "Noord-Oost",
+        "Noord-West",
+        "Oostelijk Havengebied - Indische Buurt",
+        "Osdorp",
+        "Oud-Noord",
+        "Oud-Oost",
+        "Slotervaart",
+        "Watergraafsmeer",
+        "Westerpark",
+        "Zuid"
+      ],
+      "room_type": [
+        "Entire home/apt",
+        "Hotel room",
+        "Private room",
+        "Shared room"
+      ],
+      "host_multi_listing": [
+        "no",
+        "yes"
+      ]
+    },
+    "best_params": {
+      "learning_rate": 0.05,
+      "max_depth": 8,
+      "subsample": 1.0,
+      "colsample_bytree": 1.0,
+      "n_estimators": 178
+    },
+    "val_weighted_rmse_log": 0.8730532412193462,
+    "city_std": 165.2827368966503,
+    "price_bounds": {
+      "min": 46.0,
+      "max": 1995.0
+    }
+  },
+  "Brussels": {
+    "feature_cols": [
+      "distance_km_landmark",
+      "distance_km_hub",
+      "availability_365",
+      "neighbourhood",
+      "room_type"
+    ],
+    "categorical_cols": [
+      "neighbourhood",
+      "room_type"
+    ],
+    "category_levels": {
+      "neighbourhood": [
+        "Anderlecht",
+        "Auderghem",
+        "Berchem-Sainte-Agathe",
+        "Bruxelles",
+        "Etterbeek",
+        "Evere",
+        "Forest",
+        "Ganshoren",
+        "Ixelles",
+        "Jette",
+        "Koekelberg",
+        "Molenbeek-Saint-Jean",
+        "Saint-Gilles",
+        "Saint-Josse-ten-Noode",
+        "Schaerbeek",
+        "Uccle",
+        "Watermael-Boitsfort",
+        "Woluwe-Saint-Lambert",
+        "Woluwe-Saint-Pierre"
+      ],
+      "room_type": [
+        "Entire home/apt",
+        "Hotel room",
+        "Private room",
+        "Shared room"
+      ]
+    },
+    "best_params": {
+      "learning_rate": 0.05,
+      "max_depth": 4,
+      "subsample": 1.0,
+      "colsample_bytree": 0.8,
+      "n_estimators": 178
+    },
+    "val_weighted_rmse_log": 0.6304713550641702,
+    "city_std": 74.44845230810334,
+    "price_bounds": {
+      "min": 16.0,
+      "max": 751.0
+    }
+  },
+  "Dublin": {
+    "feature_cols": [
+      "distance_km_landmark",
+      "distance_km_hub",
+      "neighbourhood",
+      "room_type",
+      "host_multi_listing"
+    ],
+    "categorical_cols": [
+      "neighbourhood",
+      "room_type",
+      "host_multi_listing"
+    ],
+    "category_levels": {
+      "neighbourhood": [
+        "Dn Laoghaire-Rathdown",
+        "Dublin City",
+        "Fingal",
+        "South Dublin"
+      ],
+      "room_type": [
+        "Entire home/apt",
+        "Hotel room",
+        "Private room",
+        "Shared room"
+      ],
+      "host_multi_listing": [
+        "no",
+        "yes"
+      ]
+    },
+    "best_params": {
+      "learning_rate": 0.1,
+      "max_depth": 7,
+      "subsample": 1.0,
+      "colsample_bytree": 1.0,
+      "n_estimators": 29
+    },
+    "val_weighted_rmse_log": 0.6943463505525861,
+    "city_std": 218.89152193985078,
+    "price_bounds": {
+      "min": 16.0,
+      "max": 2723.0
+    }
+  },
+  "Vienna": {
+    "feature_cols": [
+      "distance_km_landmark",
+      "distance_km_hub",
+      "availability_365",
+      "neighbourhood",
+      "room_type",
+      "host_multi_listing"
+    ],
+    "categorical_cols": [
+      "neighbourhood",
+      "room_type",
+      "host_multi_listing"
+    ],
+    "category_levels": {
+      "neighbourhood": [
+        "Alsergrund",
+        "Brigittenau",
+        "Donaustadt",
+        "Dbling",
+        "Favoriten",
+        "Floridsdorf",
+        "Hernals",
+        "Hietzing",
+        "Innere Stadt",
+        "Josefstadt",
+        "Landstra§e",
+        "Leopoldstadt",
+        "Liesing",
+        "Margareten",
+        "Mariahilf",
+        "Meidling",
+        "Neubau",
+        "Ottakring",
+        "Penzing",
+        "Rudolfsheim-Fnfhaus",
+        "Simmering",
+        "Wieden",
+        "Whring"
+      ],
+      "room_type": [
+        "Entire home/apt",
+        "Hotel room",
+        "Private room",
+        "Shared room"
+      ],
+      "host_multi_listing": [
+        "no",
+        "yes"
+      ]
+    },
+    "best_params": {
+      "learning_rate": 0.05,
+      "max_depth": 6,
+      "subsample": 0.8,
+      "colsample_bytree": 0.8,
+      "n_estimators": 342
+    },
+    "val_weighted_rmse_log": 0.9671019516242438,
+    "city_std": 104.14661291951612,
+    "price_bounds": {
+      "min": 13.0,
+      "max": 1254.0
+    }
+  },
+  "Prague": {
+    "feature_cols": [
+      "distance_km_landmark",
+      "distance_km_hub",
+      "availability_365",
+      "neighbourhood",
+      "room_type",
+      "host_multi_listing"
+    ],
+    "categorical_cols": [
+      "neighbourhood",
+      "room_type",
+      "host_multi_listing"
+    ],
+    "category_levels": {
+      "neighbourhood": [
+        "Běchovice",
+        "Březiněves",
+        "Dolní Chabry",
+        "Dolní Měcholupy",
+        "Dolní Počernice",
+        "Dubeč",
+        "Klánovice",
+        "Královice",
+        "Kunratice",
+        "Libuš",
+        "Lysolaje",
+        "Nebušice",
+        "Nedvězí",
+        "Petrovice",
+        "Praha 1",
+        "Praha 10",
+        "Praha 11",
+        "Praha 12",
+        "Praha 13",
+        "Praha 14",
+        "Praha 15",
+        "Praha 16",
+        "Praha 17",
+        "Praha 18",
+        "Praha 19",
+        "Praha 2",
+        "Praha 20",
+        "Praha 21",
+        "Praha 22",
+        "Praha 3",
+        "Praha 4",
+        "Praha 5",
+        "Praha 6",
+        "Praha 7",
+        "Praha 8",
+        "Praha 9",
+        "Přední Kopanina",
+        "Satalice",
+        "Slivenec",
+        "Suchdol",
+        "Troja",
+        "Velká Chuchle",
+        "Vinoř",
+        "Zbraslav",
+        "Zličín",
+        "Újezd",
+        "Čakovice",
+        "Ďáblice",
+        "Řeporyje",
+        "Šeberov",
+        "Štěrboholy"
+      ],
+      "room_type": [
+        "Entire home/apt",
+        "Hotel room",
+        "Private room",
+        "Shared room"
+      ],
+      "host_multi_listing": [
+        "no",
+        "yes"
+      ]
+    },
+    "best_params": {
+      "learning_rate": 0.1,
+      "max_depth": 4,
+      "subsample": 1.0,
+      "colsample_bytree": 0.8,
+      "n_estimators": 140
+    },
+    "val_weighted_rmse_log": 1.1408421526432213,
+    "city_std": 93.35142600341034,
+    "price_bounds": {
+      "min": 9.0316309586489,
+      "max": 1077.6396257745737
+    }
+  },
+  "Budapest": {
+    "feature_cols": [
+      "distance_km_landmark",
+      "distance_km_hub",
+      "availability_365",
+      "neighbourhood",
+      "room_type",
+      "host_multi_listing"
+    ],
+    "categorical_cols": [
+      "neighbourhood",
+      "room_type",
+      "host_multi_listing"
+    ],
+    "category_levels": {
+      "neighbourhood": [
+        "I. kerület",
+        "II. kerület",
+        "III. kerület",
+        "IV. kerület",
+        "IX. kerület",
+        "V. kerület",
+        "VI. kerület",
+        "VII. kerület",
+        "VIII. kerület",
+        "X. kerület",
+        "XI. kerület",
+        "XII. kerület",
+        "XIII. kerület",
+        "XIV. kerület",
+        "XIX. kerület",
+        "XV. kerület",
+        "XVI. kerület",
+        "XVII. kerület",
+        "XVIII. kerület",
+        "XX. kerület",
+        "XXI. kerület",
+        "XXII. kerület",
+        "XXIII. kerület"
+      ],
+      "room_type": [
+        "Entire home/apt",
+        "Hotel room",
+        "Private room",
+        "Shared room"
+      ],
+      "host_multi_listing": [
+        "no",
+        "yes"
+      ]
+    },
+    "best_params": {
+      "learning_rate": 0.05,
+      "max_depth": 6,
+      "subsample": 1.0,
+      "colsample_bytree": 1.0,
+      "n_estimators": 171
+    },
+    "val_weighted_rmse_log": 0.7878539774423283,
+    "city_std": 69.57289505531391,
+    "price_bounds": {
+      "min": 9.838867801211634,
+      "max": 696.6717779844649
+    }
+  },
+  "Lisbon": {
+    "feature_cols": [
+      "distance_km_landmark",
+      "distance_km_hub",
+      "availability_365",
+      "neighbourhood",
+      "room_type",
+      "host_multi_listing"
+    ],
+    "categorical_cols": [
+      "neighbourhood",
+      "room_type",
+      "host_multi_listing"
+    ],
+    "category_levels": {
+      "neighbourhood": [
+        "A dos Cunhados e Maceira",
+        "Abrigada e Cabanas de Torres",
+        "Agualva e Mira-Sintra",
+        "Ajuda",
+        "Alcabideche",
+        "Alcntara",
+        "Aldeia Galega da Merceana e Aldeia Gavinha",
+        "Alenquer (Santo Estvo e Triana)",
+        "Alfragide",
+        "Algs, Linda-a-Velha e Cruz Quebrada-Dafundo",
+        "Algueiro-Mem Martins",
+        "Alhandra, So Joo dos Montes e Calhandriz",
+        "Almargem do Bispo, Pro Pinheiro e Montelavar",
+        "Alvalade",
+        "Alverca do Ribatejo e Sobralinho",
+        "Areeiro",
+        "Arranh",
+        "Arroios",
+        "Arruda dos Vinhos",
+        "Aveiras de Cima",
+        "Avenidas Novas",
+        "Azambuja",
+        "Azueira e Sobral da Abelheira",
+        "Barcarena",
+        "Beato",
+        "Belm",
+        "Benfica",
+        "Bucelas",
+        "Cacm e So Marcos",
+        "Cadaval e Pro Moniz",
+        "Camarate, Unhos e Apelao",
+        "Campelos e Outeiro da Cabea",
+        "Campo de Ourique",
+        "Campolide",
+        "Carcavelos e Parede",
+        "Carnaxide e Queijas",
+        "Carnide",
+        "Carregado e Cadafais",
+        "Carvoeira",
+        "Carvoeira e Carmes",
+        "Casal de Cambra",
+        "Cascais e Estoril",
+        "Colares",
+        "Dois Portos e Runa",
+        "Encarnao",
+        "Encosta do Sol",
+        "Enxara do Bispo, Gradil e Vila Franca do Rosrio",
+        "Ericeira",
+        "Estrela",
+        "Falagueira-Venda Nova",
+        "Fanhes",
+        "Freiria",
+        "Igreja Nova e Cheleiros",
+        "Lamas e Cercal",
+        "Loures",
+        "Lourinh e Atalaia",
+        "Lousa",
+        "Lumiar",
+        "Mafra",
+        "Malveira e So Miguel de Alcaina",
+        "Manique do Intendente, V.N.de S.Pedro e Maussa",
+        "Marvila",
+        "Massam e Monte Abrao",
+        "Maxial e Monte Redondo",
+        "Milharado",
+        "Mina de gua",
+        "Miragaia e Marteleira",
+        "Misericrdia",
+        "Moita dos Ferreiros",
+        "Moscavide e Portela",
+        "Odivelas",
+        "Oeiras e S.Julio da Barra, Pao de Arcos e Caxias",
+        "Olivais",
+        "Ota",
+        "Painho e Figueiros",
+        "Parque das Naes",
+        "Penha de Frana",
+        "Peral",
+        "Ponte do Rol",
+        "Pontinha e Fames",
+        "Porto Salvo",
+        "Pvoa de Santa Iria e Forte da Casa",
+        "Pvoa de Santo Adrio e Olival de Basto",
+        "Queluz e Belas",
+        "Ramada e Caneas",
+        "Ramalhal",
+        "Reguengo Grande",
+        "Ribafria e Pereiro de Palhacana",
+        "Ribamar",
+        "Rio de Mouro",
+        "S.Maria, S.Miguel, S.Martinho, S.Pedro Penaferrim",
+        "S.Pedro e Santiago, S.Maria e S.Miguel, e Mataces",
+        "Sacavm e Prior Velho",
+        "Santa Brbara",
+        "Santa Clara",
+        "Santa Iria de Azoia, So Joo da Talha e Bobadela",
+        "Santa Maria Maior",
+        "Santiago dos Velhos",
+        "Santo Antnio",
+        "Santo Antnio dos Cavaleiros e Frielas",
+        "Santo Anto e So Julio do Tojal",
+        "Santo Isidoro",
+        "Santo Quintino",
+        "Sapataria",
+        "Silveira",
+        "So Bartolomeu dos Galegos e Moledo",
+        "So Domingos de Benfica",
+        "So Domingos de Rana",
+        "So Joo das Lampas e Terrugem",
+        "So Pedro da Cadeira",
+        "So Vicente",
+        "Sobral de Monte Agrao",
+        "Turcifal",
+        "Venda do Pinheiro e Santo Estvo das Gals",
+        "Venteira",
+        "Ventosa",
+        "Vermelha",
+        "Vialonga",
+        "Vila Franca de Xira",
+        "Vila Verde dos Francos",
+        "Vilar",
+        "Vimeiro",
+        "guas Livres"
+      ],
+      "room_type": [
+        "Entire home/apt",
+        "Hotel room",
+        "Private room",
+        "Shared room"
+      ],
+      "host_multi_listing": [
+        "no",
+        "yes"
+      ]
+    },
+    "best_params": {
+      "learning_rate": 0.1,
+      "max_depth": 8,
+      "subsample": 0.8,
+      "colsample_bytree": 1.0,
+      "n_estimators": 39
+    },
+    "val_weighted_rmse_log": 0.7523254665656722,
+    "city_std": 155.37183204299367,
+    "price_bounds": {
+      "min": 8.0,
+      "max": 1903.0
+    }
+  },
+  "Athens": {
+    "feature_cols": [
+      "distance_km_landmark",
+      "distance_km_hub",
+      "availability_365",
+      "neighbourhood",
+      "room_type",
+      "host_multi_listing"
+    ],
+    "categorical_cols": [
+      "neighbourhood",
+      "room_type",
+      "host_multi_listing"
+    ],
+    "category_levels": {
+      "neighbourhood": [
+        "1Ο ΝΕΚΡΟΤΑΦΕΙΟ",
+        "ΑΓΙΟΣ ΕΛΕΥΘΕΡΙΟΣ",
+        "ΑΓΙΟΣ ΚΩΝΣΤΑΝΤΙΝΟΣ-ΠΛΑΤΕΙΑ ΒΑΘΗΣ",
+        "ΑΓΙΟΣ ΝΙΚΟΛΑΟΣ",
+        "ΑΚΑΔΗΜΙΑ ΠΛΑΤΩΝΟΣ",
+        "ΑΚΡΟΠΟΛΗ",
+        "ΑΜΠΕΛΟΚΗΠΟΙ",
+        "ΑΝΩ ΚΥΨΕΛΗ",
+        "ΑΝΩ ΠΑΤΗΣΙΑ",
+        "ΒΟΤΑΝΙΚΟΣ",
+        "ΓΚΑΖΙ",
+        "ΓΚΥΖΗ",
+        "ΓΟΥΒΑ",
+        "ΓΟΥΔΙ",
+        "ΕΛΛΗΝΟΡΩΣΩΝ",
+        "ΕΜΠΟΡΙΚΟ ΤΡΙΓΩΝΟ-ΠΛΑΚΑ",
+        "ΖΑΠΠΕΙΟ",
+        "ΘΗΣΕΙΟ",
+        "ΙΛΙΣΙΑ",
+        "ΚΕΡΑΜΕΙΚΟΣ",
+        "ΚΟΛΟΚΥΝΘΟΥ",
+        "ΚΟΛΩΝΑΚΙ",
+        "ΚΟΛΩΝΟΣ",
+        "ΚΟΥΚΑΚΙ-ΜΑΚΡΥΓΙΑΝΝΗ",
+        "ΚΥΨΕΛΗ",
+        "ΛΥΚΑΒΗΤΤΟΣ",
+        "ΜΟΥΣΕΙΟ-ΕΞΑΡΧΕΙΑ-ΝΕΑΠΟΛΗ",
+        "ΝΕΑ ΚΥΨΕΛΗ",
+        "ΝΕΟΣ ΚΟΣΜΟΣ",
+        "ΝΙΡΒΑΝΑ",
+        "ΠΑΓΚΡΑΤΙ",
+        "ΠΑΤΗΣΙΑ",
+        "ΠΕΔΙΟ ΑΡΕΩΣ",
+        "ΠΕΝΤΑΓΩΝΟ",
+        "ΠΕΤΡΑΛΩΝΑ",
+        "ΠΛΑΤΕΙΑ ΑΜΕΡΙΚΗΣ",
+        "ΠΛΑΤΕΙΑ ΑΤΤΙΚΗΣ",
+        "ΠΟΛΥΓΩΝΟ",
+        "ΠΡΟΜΠΟΝΑ",
+        "ΡΗΓΙΛΛΗΣ",
+        "ΡΙΖΟΥΠΟΛΗ",
+        "ΣΕΠΟΛΙΑ",
+        "ΣΤΑΔΙΟ",
+        "ΣΤΑΘΜΟΣ ΛΑΡΙΣΗΣ"
+      ],
+      "room_type": [
+        "Entire home/apt",
+        "Hotel room",
+        "Private room",
+        "Shared room"
+      ],
+      "host_multi_listing": [
+        "no",
+        "yes"
+      ]
+    },
+    "best_params": {
+      "learning_rate": 0.05,
+      "max_depth": 6,
+      "subsample": 0.8,
+      "colsample_bytree": 1.0,
+      "n_estimators": 218
+    },
+    "val_weighted_rmse_log": 0.7649800136990164,
+    "city_std": 102.12170269240175,
+    "price_bounds": {
+      "min": 12.0,
+      "max": 1216.0
+    }
+  },
+  "Copenhagen": {
+    "feature_cols": [
+      "distance_km_landmark",
+      "distance_km_hub",
+      "availability_365",
+      "neighbourhood",
+      "room_type"
+    ],
+    "categorical_cols": [
+      "neighbourhood",
+      "room_type"
+    ],
+    "category_levels": {
+      "neighbourhood": [
+        "Amager Vest",
+        "Amager st",
+        "Bispebjerg",
+        "Brnshj-Husum",
+        "Frederiksberg",
+        "Indre By",
+        "Nrrebro",
+        "Valby",
+        "Vanlse",
+        "Vesterbro-Kongens Enghave",
+        "sterbro"
+      ],
+      "room_type": [
+        "Entire home/apt",
+        "Hotel room",
+        "Private room",
+        "Shared room"
+      ]
+    },
+    "best_params": {
+      "learning_rate": 0.1,
+      "max_depth": 7,
+      "subsample": 1.0,
+      "colsample_bytree": 0.8,
+      "n_estimators": 43
+    },
+    "val_weighted_rmse_log": 0.5255821212967938,
+    "city_std": 112.1539766490146,
+    "price_bounds": {
+      "min": 20.095116886596557,
+      "max": 1339.674459106437
+    }
+  },
+  "Stockholm": {
+    "feature_cols": [
+      "distance_km_landmark",
+      "availability_365",
+      "neighbourhood",
+      "room_type",
+      "host_multi_listing"
+    ],
+    "categorical_cols": [
+      "neighbourhood",
+      "room_type",
+      "host_multi_listing"
+    ],
+    "category_levels": {
+      "neighbourhood": [
+        "Bromma",
+        "Enskede-Årsta-Vantörs",
+        "Farsta",
+        "Hägersten-Liljeholmens",
+        "Hässelby-Vällingby",
+        "Kungsholmens",
+        "Norrmalms",
+        "Rinkeby-Tensta",
+        "Skarpnäcks",
+        "Skärholmens",
+        "Spånga-Tensta",
+        "Södermalms",
+        "Älvsjö",
+        "Östermalms"
+      ],
+      "room_type": [
+        "Entire home/apt",
+        "Hotel room",
+        "Private room",
+        "Shared room"
+      ],
+      "host_multi_listing": [
+        "no",
+        "yes"
+      ]
+    },
+    "best_params": {
+      "learning_rate": 0.05,
+      "max_depth": 4,
+      "subsample": 0.8,
+      "colsample_bytree": 0.8,
+      "n_estimators": 337
+    },
+    "val_weighted_rmse_log": 0.5789904819193094,
+    "city_std": 146.1274403630639,
+    "price_bounds": {
+      "min": 17.171260732037958,
+      "max": 3163.1269769543605
+    }
+  },
+  "Oslo": {
+    "feature_cols": [
+      "distance_km_landmark",
+      "distance_km_hub",
+      "availability_365",
+      "neighbourhood",
+      "room_type",
+      "host_multi_listing"
+    ],
+    "categorical_cols": [
+      "neighbourhood",
+      "room_type",
+      "host_multi_listing"
+    ],
+    "category_levels": {
+      "neighbourhood": [
+        "Alna",
+        "Bjerke",
+        "Frogner",
+        "Gamle Oslo",
+        "Grorud",
+        "Grünerløkka",
+        "Marka",
+        "Nordre Aker",
+        "Nordstrand",
+        "Sagene",
+        "Sentrum",
+        "St. Hanshaugen",
+        "Stovner",
+        "Søndre Nordstrand",
+        "Ullern",
+        "Vestre Aker",
+        "Østensjø"
+      ],
+      "room_type": [
+        "Entire home/apt",
+        "Private room",
+        "Shared room"
+      ],
+      "host_multi_listing": [
+        "no",
+        "yes"
+      ]
+    },
+    "best_params": {
+      "learning_rate": 0.1,
+      "max_depth": 7,
+      "subsample": 0.8,
+      "colsample_bytree": 0.8,
+      "n_estimators": 83
+    },
+    "val_weighted_rmse_log": 0.6581066178431719,
+    "city_std": 94.47391456422332,
+    "price_bounds": {
+      "min": 17.060479399471124,
+      "max": 1108.9311609656231
+    }
+  },
+  "Riga": {
+    "feature_cols": [
+      "distance_km_landmark",
+      "availability_365",
+      "neighbourhood",
+      "room_type",
+      "host_multi_listing"
+    ],
+    "categorical_cols": [
+      "neighbourhood",
+      "room_type",
+      "host_multi_listing"
+    ],
+    "category_levels": {
+      "neighbourhood": [
+        "AtgÄzene",
+        "Avoti",
+        "BeberbeÄ·i",
+        "BieriÅi",
+        "BiÅ¡umuiÅ¾a",
+        "Brasa",
+        "BuÄ¼Ä¼i",
+        "Centrs",
+        "DaugavgrÄ«va",
+        "Dzirciems",
+        "DÄrzciems",
+        "DÄrziÅi",
+        "GrÄ«ziÅkalns",
+        "Imanta",
+        "IÄ¼Ä£uciems",
+        "Jugla",
+        "Kleisti",
+        "MangaÄ¼sala",
+        "Maskavas forÅ¡tate",
+        "MeÅ¾aparks",
+        "MÄ«lgrÄvis",
+        "PleskodÄle",
+        "Purvciems",
+        "PÄtersala-Andrejsala",
+        "PÄ¼avnieki",
+        "Salas",
+        "Sarkandaugava",
+        "Skanste",
+        "Teika",
+        "TorÅakalns",
+        "Vecdaugava",
+        "VecmÄ«lgrÄvis",
+        "VecpilsÄta",
+        "VecÄÄ·i",
+        "Voleri",
+        "Zasulauks",
+        "Ziepniekkalns",
+        "ZolitÅ«de",
+        "Ägenskalns",
+        "Äiekurkalns",
+        "Ä¶engarags",
+        "Ä¶Ä«psala",
+        "Å ampÄteris"
+      ],
+      "room_type": [
+        "Entire home/apt",
+        "Hotel room",
+        "Private room",
+        "Shared room"
+      ],
+      "host_multi_listing": [
+        "no",
+        "yes"
+      ]
+    },
+    "best_params": {
+      "learning_rate": 0.05,
+      "max_depth": 7,
+      "subsample": 1.0,
+      "colsample_bytree": 0.8,
+      "n_estimators": 142
+    },
+    "val_weighted_rmse_log": 0.5575223352962864,
+    "city_std": 40.80720844730237,
+    "price_bounds": {
+      "min": 10.0,
+      "max": 431.0
+    }
+  },
+  "_meta": {
+    "pi_method": "naive",
+    "quantile_alpha": [
+      0.025,
+      0.975
+    ],
+    "pi_overall_outside_pct": 3.686380043143034
+  }
+}

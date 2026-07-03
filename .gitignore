@@ -1,0 +1,48 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Reviews CSVs - not used by the app, very large
+*/reviews_*.csv
+
+# Neighbourhood CSVs - app uses geojson, not these
+*/neighbourhoods_*.csv
+Berlin/neighbourhoods_Berlin.csv
+
+# Training/evaluation data - not needed at runtime
+model_artifacts/train.csv
+model_artifacts/test.csv
+model_artifacts/val.csv
+model_artifacts/test_predictions.csv
+model_artifacts/accuracy_by_district.csv
+model_artifacts/accuracy_by_city.csv
+model_artifacts/calibration_by_city.csv
+model_artifacts/calibration_by_price_bucket.csv
+model_artifacts/district_std_by_city.csv
+model_artifacts/feature_importance_by_city.csv
+model_artifacts/feature_pvalues_by_city.csv
+
+# Quantile models - not used by the app
+model_artifacts/by_city/xgb_quantile_model_*.json
+
+# Paris - no trained model/landmarks
+Paris/
+
+# Notebooks and reports
+*.ipynb
+*.pdf
+*.docx
+
+# Local dev files
+run.bat
+CLAUDE.md
+.claude/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
