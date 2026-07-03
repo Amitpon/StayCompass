@@ -234,4 +234,4 @@ try:
 except Exception as e:
     st.error(f"Something went wrong building your results: {e}")
     if st.button("Back to Map"):
-        st.switch_page("app.py")
+        st.switch_page("Map.py")
