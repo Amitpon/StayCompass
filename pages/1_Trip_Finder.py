@@ -5,12 +5,12 @@ import streamlit.components.v1 as components
 
 import common
 
-st.set_page_config(page_title="StayCompass - Trip Finder", layout="wide")
+st.set_page_config(page_title="StayCompass - Trip Finder", layout="wide", page_icon="static/logo.png")
 
 font_scale, high_contrast, large_targets = common.render_appearance_controls()
 common.inject_theme_css(font_scale, high_contrast, large_targets)
 
-st.title("StayCompass")
+st.image("static/logo.png", width=220)
 st.caption("Tell us your budget and preferences - we'll rank the best city and neighbourhood candidates "
            "using our trained price model")
 

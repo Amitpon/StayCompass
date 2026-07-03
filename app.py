@@ -57,12 +57,12 @@ def build_choropleth(listings_df, geojson, room_types, price_range):
     return enriched, stats, filtered
 
 
-st.set_page_config(page_title="StayCompass - Map", layout="wide")
+st.set_page_config(page_title="StayCompass - Map", layout="wide", page_icon="static/logo.png")
 
 font_scale, high_contrast, large_targets = common.render_appearance_controls()
 common.inject_theme_css(font_scale, high_contrast, large_targets)
 
-st.title("StayCompass")
+st.image("static/logo.png", width=220)
 st.caption("Interactive price and density analytics across 16 European cities")
 
 default_index = common.CITIES.index("Berlin")
